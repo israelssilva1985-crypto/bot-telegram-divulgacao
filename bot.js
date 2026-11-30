@@ -480,8 +480,9 @@ const MEUS_LINKS_PERSONALIZADOS = [
     { titulo: 'CHINESA SEM LIMITES DE SAQUE 🇨🇳💰', url: 'https://ydrgl3.com/?pid=3468467757' },
     { titulo: 'BÔNUS DE BOAS-VINDAS SEM DEPÓSITO 🎟️🤑', url: 'https://rt9p87.com/?pid=2540232740' },
     { titulo: 'MULTIPLICADOR MÁXIMO ATIVADO 💣🔥', url: 'https://75cc12.com/?pid=3881404916' },
-    { titulo: 'PLATAFORMA DO DRAGÃO SOLTANDO 🐉💸', url: 'https://5kkk07.com/?pid=6600386280' },
-    { titulo: 'RODADAS GRÁTIS LIBERADAS 🎰🎁', url: 'https://79p003.com/?pid=6366853274' },
+    { titulo: 'PLATAFORMA DO DRAGÃO SOLTANDO 🐉💸', url: 'https://5kkk21.com/?pid=6905205884' },
+    { titulo: 'RODADAS GRÁTIS LIBERADAS 🎰🎁', url: 'https://79p005.com/?pid=6630628383' },
+    { titulo: 'CASA CHINESA FORRANDO 🎰', url: 'https://79v03.com/?pid=6274459118' },
     { titulo: 'BANCA BAIXA MULTIPLICANDO RÁPIDO 📊💵', url: 'https://ff345.org/?pid=1438668279' }
 ];
 
