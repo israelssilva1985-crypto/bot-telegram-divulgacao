@@ -98,7 +98,7 @@ async function buscarGruposAprovados(forcarAtualizacao = false) {
     while (true) {
         let query = supabase
             .from('groups')
-            .select('id, telegram_chat_id, name, link, boost_tier, plan, member_count, bot_username')
+            .select('id, telegram_chat_id, name, link, boost_tier, member_count, bot_username')
             .eq('status', 'approved')
             .order('id', { ascending: true })
             .limit(tamanhoPagina);
